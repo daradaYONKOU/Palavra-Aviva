@@ -1,0 +1,6 @@
+{
+  "name": "Bíblia Aviva",
+  "description": "Bíblia Sagrada com várias versões, devocional e planos de leitura para uso pessoal e offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

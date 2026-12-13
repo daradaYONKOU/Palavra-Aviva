@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bíblia Aviva</string>
+    <string name="app_subtitle">Bíblia · Devocional · Planos</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_bible">Bíblia</string>
+    <string name="nav_read">Ler</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_study">Estudo</string>
+    <string name="nav_versions">Versões</string>
+    <string name="nav_devotional">Devocional</string>
+    <string name="nav_plans">Planos</string>
+    <string name="verse_of_the_day">Versículo do dia</string>
+    <string name="continue_reading">Continuar leitura</string>
+    <string name="read_chapter">Ler capítulo</string>
+    <string name="compare_versions">Comparar versões</string>
+    <string name="old_testament">Antigo Testamento</string>
+    <string name="new_testament">Novo Testamento</string>
+    <string name="search_hint">Buscar versículo ou referência (ex: João 3:16)</string>
+    <string name="tab_bookmarks">Favoritos</string>
+    <string name="tab_highlights">Destaques</string>
+    <string name="tab_notes">Anotações</string>
+    <string name="tab_plans">Planos</string>
+    <string name="settings_title">Aparência e Leitura</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_settings">Configurações</string>
+    <string name="cd_copy">Copiar</string>
+    <string name="cd_share">Compartilhar</string>
+    <string name="cd_bookmark">Favoritar</string>
+    <string name="cd_compare">Comparar versões</string>
+    <string name="cd_font_settings">Aparência do texto</string>
+    <string name="cd_prev_chapter">Capítulo anterior</string>
+    <string name="cd_next_chapter">Próximo capítulo</string>
+    <string name="cd_hero_bible">Bíblia aberta em tecido de linho sob luz da manhã</string>
+    <string name="cd_empty_study">Ilustração de lamparina e livro aberto</string>
+    <string name="cd_versions_library">Estante com edições encadernadas da Bíblia</string>
+    <string name="cd_delete">Excluir</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_close">Fechar</string>
+    <string name="cd_clear_search">Limpar busca</string>
+    <string name="cd_download_version">Baixar versão completa</string>
+    <string name="cd_version_active">Versão ativa</string>
+</resources>
